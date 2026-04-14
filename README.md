@@ -1,16 +1,39 @@
-# React + Vite
+#  FocusFlow – Pomodoro Timer App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+FocusFlow is a simple and elegant Pomodoro timer built with React to help you stay productive and manage your time effectively.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ⏱️ **25-minute Focus Mode**
+* ☕ **5-minute Short Break**
+* 🌴 **20-minute Long Break**
+* ▶️ Start / Pause timer
+* 🔄 Reset timer
+* 🔔 Alert when time is up
+* 🔁 Automatic mode switching (Focus ↔ Short Break)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ⚛️ React (Hooks: `useState`, `useEffect`)
+* 🎨 Tailwind CSS (for styling)
+
+---
+
+
+## 🧠 How It Works
+
+* The timer starts in **Focus mode (25 min)** by default.
+* When the timer reaches zero:
+
+  * Focus → Short Break
+  * Short Break → Focus
+* You can manually switch between:
+
+  * Focus
+  * Short Break
+  * Long Break
+
